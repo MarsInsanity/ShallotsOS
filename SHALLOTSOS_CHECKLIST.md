@@ -775,6 +775,29 @@ Daily TreeFrogUI merge, 2026-11-01:
       box art while scrolling a big list
 
 
+Daily TreeFrogUI merge, 2026-11-29:
+
+- [x] Merged TreeFrogUI upstream main 6b92c11 (de4f6ea, b656895, 8b251a0,
+      9fda522, 6988f5d, 6b92c11): TreeFrogUI-Horizontal screenshot on the
+      README and website, TurboGrafx-CD / PC Engine CD setup in
+      docs/cores/pce.md (syscard3.pce BIOS, .cue in roms/pce), SF3500 HDMI
+      fallback (issue #101) and a direct GB350 stock backup link in
+      install.md, a gbc row in the old ROM folder table. One conflict, in
+      README.md: upstream edited TreeFrogUI's folder table, which ShallotsOS
+      replaced with its Recalbox table (already has gbc), so ours is kept.
+      Docs only; device build unchanged
+- [ ] Still NOT merged: FrogUI copy. TreeFrogUI's pin is still 47e9c95;
+      frogui/UPSTREAM stays 4978824 (hand port needed, see 2026-11-14/24)
+- [ ] Still NOT merged: picoarch r36sx, now cbeb463..26d0872. New since
+      2026-11-27: 26d0872 "Accept quoted RetroArch cheat file values"
+      (cheat.c, TreeFrogUI issue #106; merges cleanly) and 49bf140 + its
+      revert 6f3ec04 (no net change). Same two blockers: this session could
+      not push to ShallotsOS_picoarch (not in its sources), and the test
+      merge still conflicts only in hwdisp.c (panel_build() aspect fit and
+      hwdisp_present_direct(), see 2026-11-27)
+- ebook_reader still 281630d, pcsx4all still a980f62: nothing new upstream
+- [x] Build: https://github.com/MarsInsanity/ShallotsOS/actions/runs/46254031120 (green; ShallotsOS a145896, started manually since the push touched no workflow paths)
+
 Daily TreeFrogUI merge, 2026-11-27:
 
 - [x] Merged TreeFrogUI upstream main 0dfc1d3 ("Document MuOS theme
