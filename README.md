@@ -8,7 +8,7 @@ A free, custom game-menu (frontend) for a range of MIPS-based Hichip handhelds -
 
 **Supported devices:** R36SX (v2.6 & v2.7), **R36 HD** (and R36SX clones - see [install guide](install.md#r36sx-clones-r36hd-etc)), SF3000, SF3000 HD, SF3000HD without HDMI, SF3100, SF3500, and GB350.
 
-![UI Preview on SF3000 Console](console.jpg)
+![TreeFrogUI-Horizontal launcher in Midnight Cyan](site/assets/images/treefrogui-horizontal.png)
 
 > ### 🧅 ShallotsOS
 > ShallotsOS is a TreeFrogUI fork that looks and feels like
