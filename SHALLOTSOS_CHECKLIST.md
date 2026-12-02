@@ -775,6 +775,27 @@ Daily TreeFrogUI merge, 2026-11-01:
       box art while scrolling a big list
 
 
+Daily TreeFrogUI merge, 2026-12-02:
+
+- [x] Merged TreeFrogUI upstream main fa4b840 ("Improve TreeFrogUI search
+      visibility and document fake R36S compatibility"): new website guide
+      site/guides/r36s-clones.md (which R36S/R36SX clone revisions work),
+      SEO meta tags in the site layout, site/sitemap.xml, links from the
+      guides/installation pages, README pointer to the clone guide. One
+      conflict, README.md supported-devices line: took upstream's wording
+      (v3.0 reported working with the v2.7 setup, R36HD tested on
+      R36S-H.05-V1.2) and kept our link to install.md's clone section.
+      Docs only; device build unchanged
+- [ ] Still NOT merged: FrogUI copy. TreeFrogUI's pin is still 47e9c95;
+      frogui/UPSTREAM stays 4978824 (hand port needed, see 2026-11-14/24)
+- [ ] Still NOT merged: picoarch r36sx (still 26d0872, nothing new since
+      2026-11-29). Same blockers: this session could only push to ShallotsOS
+      (ShallotsOS_picoarch not in its GitHub scope, no add_repo tool), and the
+      merge conflicts in hwdisp.c (see 2026-11-27)
+- ebook_reader still 281630d (PDF zoom still needs a hand port, see
+  2026-11-27), pcsx4all still a980f62: nothing new upstream
+- [x] Build: https://github.com/MarsInsanity/ShallotsOS/actions/runs/46864679673 (green; ShallotsOS 5cf4dbf, started manually since the push touched no workflow paths)
+
 Daily TreeFrogUI merge, 2026-11-29:
 
 - [x] Merged TreeFrogUI upstream main 6b92c11 (de4f6ea, b656895, 8b251a0,
