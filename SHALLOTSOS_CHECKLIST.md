@@ -775,6 +775,29 @@ Daily TreeFrogUI merge, 2026-11-01:
       box art while scrolling a big list
 
 
+Daily TreeFrogUI merge, 2026-12-06:
+
+- Nothing merged. TreeFrogUI main still fa4b840 (merged 2026-12-02);
+  FrogUI pin still 47e9c95, frogui/UPSTREAM stays 4978824 (hand port
+  needed, see 2026-11-14/24); ebook_reader still 281630d, pcsx4all still
+  a980f62
+- [ ] NOT merged: picoarch r36sx, now cbeb463..ffacab9. New since
+      2026-12-02: ffacab9 "Center hardware-scaled game frames on SF3000 and
+      R36SX panels" (hwdisp.c/.h, menu.c, plat_sdl.c, new display tests).
+      Two blockers: (1) this session could not push to ShallotsOS_picoarch
+      (not in its sources, no add_repo tool; git proxy 403); (2) the test
+      merge into claude/gameswitcher-fn-hold now conflicts in hwdisp.c (as
+      2026-11-27) and in plat_sdl.c (6 hunks): upstream adds a `gameplay`
+      argument to sf3000_fb_blit() and a `frame_scale` per frame, drops the
+      R36SX filter routing block (ours: game = chosen filter, menu =
+      Nearest, SF-class = HW bilinear) and bails out of the CPU fallback for
+      game frames; ours keeps lag_us()/lag_frame() timing around the blits,
+      exports sf3000_panel_w/h(), and treats g_menu_hi as a menu frame.
+      Both sides reworked the same R36SX presentation path, so this needs a
+      hand merge and a device test of every aspect/scaling/filter mode
+- No build: nothing changed in the device build (latest green stays
+  https://github.com/MarsInsanity/ShallotsOS/actions/runs/46864679673)
+
 Daily TreeFrogUI merge, 2026-12-02:
 
 - [x] Merged TreeFrogUI upstream main fa4b840 ("Improve TreeFrogUI search
